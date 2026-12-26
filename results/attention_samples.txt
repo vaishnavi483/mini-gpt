@@ -1,0 +1,30 @@
+===== model=attention, temperature=0.8, top_k=None, prompt='\n', seed=42 =====
+
+ET:
+My tatscope to sasto on ikis thy wheifroup come myou ot, plyou thy dind the fe ow whilan I bewech ond ast toug, an for, me bulef the be tris le hand to onos the ows fron cele were the:
+Mer I be ad llow and mein desu irdo armeen whond spand be ghherd tan:
+Nourthe's aks,
+Ther doucie fa frand ber
+'Tlirn,
+Now dild fiun se nd than my have cer ofrad whoper thist, hor SA:
+Wend
+Ser te your.
+
+ICHENTougonto imno wigaf pinedyo bes faped
+No arthus ther ad mefot thicoffo frorns se cancet thincond ot ourc
+
+===== model=attention, temperature=0.8, top_k=None, prompt='ROMEO:', seed=42 =====
+ROMEO:
+Teny,
+Andscope to satto on ikis thy wheifroup come myou ot, plyou thy dind the fe ow whilan I bewech ond ast toug, an for, me bulef the be tris le hand to onos the ows fron cele were the:
+Mer I be ad llow and mein desu irdo armeen whond spand be ghherd tan:
+Nourthe's aks,
+Ther doucie fa frand ber
+'Tlirn,
+Now dild fiun se nd than my have cer ofrad whoper thist, hor SA:
+Wend
+Ser te your.
+
+ICHENTougonto imno wigaf pinedyo bes faped
+No arthus ther ad mefot thicoffo frorns se cancet thincond ot ourc
+
